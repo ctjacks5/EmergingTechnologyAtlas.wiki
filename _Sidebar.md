@@ -7,4 +7,4 @@
 * [Ideas/Concepts](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Ideas-and-Concepts)
 * [Resources](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Resources)
 * [Events](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Events)
-* [Media/Press](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Media-Press)
+* [Media/Press](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Media-and-Press)
