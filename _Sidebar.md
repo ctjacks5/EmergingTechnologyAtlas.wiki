@@ -9,4 +9,4 @@
 * [Events](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Events)
 * [Media/Press](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Media-and-Press)
 * [Social Technology (SocialGov)](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Social-Technology-(SocialGov))
-* [National Action Plan GitHub Page](https://github.com/GSA/participate-nap4/issues)
+* [National Action Plan Goals](https://github.com/GSA/participate-nap4/issues)
