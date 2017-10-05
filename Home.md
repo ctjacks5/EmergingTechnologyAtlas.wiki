@@ -1,4 +1,4 @@
-# Emerging Citizen Technology
+# Emerging Technology Atlas
 
 GSA’s Emerging Citizen Technology program collaborates with agencies, startups, small businesses, civic organizations and inter-agency communities to implement government-wide public service modernization initiatives like:
 
