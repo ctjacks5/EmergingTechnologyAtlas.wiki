@@ -1,7 +1,7 @@
 ## [Introduction](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Artificial-Intelligence-Introduction)
-## Framing
-## Federal Use Cases
-## Ideas/Concepts
-## Resources
-## Events
-## Media/Press
+## [Framing](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Artificial-Intelligence-Framing)
+## [Federal Use Cases](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Artificial-Intelligence-Federal-Use-Cases)
+## [Ideas and Concepts](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Artificial-Intelligence-Ideas-and-Concepts)
+## [Resources](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Artificial-Intelligence-Resources)
+## [Events](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Artificial-Intelligence-Events)
+## [Media and Press](https://github.com/ctjacks5/EmergingCitizenTechnology/wiki/Artificial-Intelligence-Media-and-Press)
